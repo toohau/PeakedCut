@@ -1,0 +1,20 @@
+{
+  "name": "peakcut",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn long videos and live streams into captioned vertical clips, ready to post.",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "compression": "^1.8.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}

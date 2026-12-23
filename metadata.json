@@ -1,0 +1,5 @@
+{
+  "name": "PeakCut",
+  "description": "Turn long videos and live streams into captioned vertical clips, ready to post.",
+  "requestFramePermissions": []
+}
